@@ -4,9 +4,9 @@ I write about Chinese AI companies expanding overseas and US companies entering 
 
 ### What I’m working on
 
-**[The AI Duet](https://theaiduet.com/)** · Conversations with people building AI products and taking them into new markets. [Explore the site’s code](https://github.com/mozartk626/theaiduet).
+**[The AI Duet](https://theaiduet.com/)** · Conversations with people building AI products and taking them into new markets.
 
-**[Slow Walk](https://github.com/mozartk626/slow-walk)** · A little app for walking the dog. Pick a route for your mood, record the walk and leave yourself a note.
+**Slow Walk** · A little app for walking the dog. Pick a route for your mood, record the walk and leave yourself a note.
 
 > 散步不是任务，是你留给自己的那半小时。
 
